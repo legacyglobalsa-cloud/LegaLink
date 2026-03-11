@@ -281,6 +281,8 @@ export default function Home() {
           <div className="flex items-center gap-2 text-slate-500">
             <Shield className="w-5 h-5 text-[#F5C518]" />
             <span className="font-semibold text-slate-700">DOT Verified Partner</span>
+            <span className="hidden sm:block text-slate-300">|</span>
+            <span className="font-medium text-slate-600">Linking you to the World</span>
           </div>
         </div>
       </section>

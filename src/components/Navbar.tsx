@@ -2,7 +2,7 @@ import { Link, useLocation } from 'react-router-dom';
 import { Menu, X, Globe, User } from 'lucide-react';
 import { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import logo from '../assets/LegaLink-Logo.png';
+import logo from '../assets/InlineLogo.png';
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);

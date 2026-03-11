@@ -25,7 +25,7 @@ export default function About() {
 
         <div className="relative z-10 max-w-7xl mx-auto px-6 lg:px-10 py-24 md:py-32 text-center">
           <motion.div initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6 }} className="max-w-3xl mx-auto">
-            <h1 className="text-4xl md:text-6xl font-extrabold text-white mb-6 leading-tight">Empowering OFW Travel Dreams</h1>
+            <h1 className="text-4xl md:text-6xl font-extrabold text-white mb-6 leading-tight">Linking you to the World</h1>
             <p className="text-lg text-white/75 max-w-2xl mx-auto">We connect hardworking OFWs to their dream tropical destinations in the Philippines and Vietnam with hassle-free payments.</p>
           </motion.div>
         </div>

@@ -16,6 +16,9 @@ export default function Footer() {
             <Link to="/" className="inline-block">
               <img src={logo} alt="LegaLink" className="h-12 brightness-0 invert" />
             </Link>
+            <p className="text-xs font-semibold uppercase tracking-[0.3em] text-[#F5C518]">
+              Linking you to the World
+            </p>
             <p className="text-sm leading-relaxed text-slate-500 max-w-xs">
               The ultimate gateway for OFWs to explore Vietnam and the Philippines. Flexible BNPL payments, curated tours, unforgettable journeys.
             </p>
