@@ -5,7 +5,7 @@ export default function About() {
   const values = [
     { icon: <Users className="w-7 h-7 text-[#E8315B]" />, title: "OFW Centric", desc: "Designed specifically for Overseas Filipino Workers globally, ensuring hassle-free bookings anywhere." },
     { icon: <Banknote className="w-7 h-7 text-[#F5C518]" />, title: "Flexible BNPL", desc: "First to integrate Tabby (UAE) and Tamara (GCC) for seamless 4x zero-interest installments." },
-    { icon: <SearchCheck className="w-7 h-7 text-[#E8315B]" />, title: "Curated Experiences", desc: "Handpicked tropical escapes in Vietnam and the Philippines, guaranteed quality every trip." },
+    { icon: <SearchCheck className="w-7 h-7 text-[#E8315B]" />, title: "Curated Experiences", desc: "Handpicked tropical escapes in Vietnam and the Philippines with trusted Halal hotels, Halal restaurants, and Halal kitchen partners." },
     { icon: <Globe2 className="w-7 h-7 text-[#F5C518]" />, title: "BBMG Partner", desc: "Proud supporter of the Bisita Be My Guest program by the DOT, offering huge incentives." }
   ];
 
@@ -41,7 +41,7 @@ export default function About() {
               LegaLink was built with a simple premise: Overseas Filipino Workers deserve stress-free vacations. We've partnered with Tabby and Tamara to let you book flights and hotels without touching your savings.
             </p>
             <p className="text-base text-slate-600 leading-relaxed">
-              We focus on Vietnam and the Philippines—two paradises offering world-class beaches, rich culture, and stunning nature.
+              We focus on Vietnam and the Philippines, pairing world-class beaches, rich culture, and stunning nature with trusted Halal hotels, Halal restaurants, and Halal kitchen partners for more comfortable travel.
             </p>
           </div>
           <div className="relative">

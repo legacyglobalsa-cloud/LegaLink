@@ -284,6 +284,11 @@ export default function Home() {
             <span className="hidden sm:block text-slate-300">|</span>
             <span className="font-medium text-slate-600">Linking you to the World</span>
           </div>
+          <div className="flex items-center gap-2 text-slate-500">
+            <span className="font-semibold text-slate-700">Halal Hotel & Dining Partners</span>
+            <span className="hidden sm:block text-slate-300">|</span>
+            <span className="font-medium text-slate-600">Vietnam & the Philippines</span>
+          </div>
         </div>
       </section>
 

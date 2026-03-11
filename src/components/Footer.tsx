@@ -20,7 +20,7 @@ export default function Footer() {
               Linking you to the World
             </p>
             <p className="text-sm leading-relaxed text-slate-500 max-w-xs">
-              The ultimate gateway for OFWs to explore Vietnam and the Philippines. Flexible BNPL payments, curated tours, unforgettable journeys.
+              The ultimate gateway for OFWs to explore Vietnam and the Philippines, with flexible BNPL payments, curated tours, and trusted Halal hotels, Halal restaurants, and Halal kitchen partners.
             </p>
             <div className="flex gap-3">
               {[Facebook, Instagram, Youtube].map((Icon, i) => (
